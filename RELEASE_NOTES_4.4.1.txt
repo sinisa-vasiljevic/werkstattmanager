@@ -1,0 +1,9 @@
+WERKSTATTMANAGER 4.4.1
+
+Behoben:
+1. Dokumente und Belege werden auf iPhone/PWA innerhalb der App angezeigt. Zusätzlich: Extern öffnen und Teilen / sichern.
+2. Fahrzeugspezifische Richtzeiten zeigen nur Getriebeleistungen, die zum gespeicherten Getriebetyp passen.
+
+Nur hierfür zusätzlich geändert: sichtbare Version und Service-Worker-Cache auf 4.4.1, damit die installierte PWA aktualisiert.
+
+Unverändert: Auftrags-, Kosten-, Rabatt-, Material-, KI-, Wartungs-, Kunden- und Fahrzeuglogik sowie lokale Datenstruktur.
