@@ -1,0 +1,10 @@
+WERKSTATTMANAGER 4.5.0
+- Gesamte App: neue Petrol/Tuerkis-Farbwelt und Karten-/Navigationsdesign.
+- Startuebersicht: Aufbau und Kennzahlen unveraendert.
+- Hauptreiter Fahrzeuge in Garage umbenannt.
+- Fahrzeugliste und Filter bleiben erhalten.
+- Geoeffnetes Fahrzeug: neuer Kopf und horizontale Bereichsnavigation mit Uebersicht, Serviceheft, Wartung, Dokumente, Technik, Historie/Kosten und Material.
+- Bisherige Funktionen fuer Auftraege, Dokumente, Wartung und Technik werden weiterverwendet.
+- localStorage-Schluessel und IndexedDB unveraendert, keine Datenmigration.
+- Service Worker Cache auf 4.5.0.
+- Nicht live auf iPhone und mit echten Daten getestet. Vor produktivem Einsatz Backup exportieren und in einer Testumgebung pruefen.
