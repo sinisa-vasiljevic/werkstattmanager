@@ -1,1 +1,6 @@
-Basis: exakt hochgeladene index.html und sw.js v4.5.1. Nur Dashboard-Klickziele, TUeV-Karten und Versions-/Cachekennung geaendert. CSS unveraendert. WhatsApp stopPropagation. Statische JS-Tests bestanden; kein echter iPhone-Test.
+WERKSTATTMANAGER v4.5.2 - Navigation auf Basis v4.5.1
+- Vier Übersichtskarten: Kunden, eigene Fahrzeuge, Kunden-/Familienfahrzeuge und TÜV fällig sind anklickbar.
+- TÜV-Fahrzeugkarten öffnen die jeweilige Fahrzeugzentrale; WhatsApp bleibt separat.
+- Design/CSS unverändert, Daten-/Speicherlogik unverändert.
+- Version und Service-Worker-Cache auf 4.5.2 gesetzt.
+- Tests: statische Syntax- und Änderungsprüfung; kein echter iPhone-/Deployment-Test.
