@@ -1,0 +1,1 @@
+4.5.2: Vier Dashboard-Kacheln navigieren zu Kunden, Garage Eigene, Garage Kundenfahrzeuge und TUeV-Abschnitt. TUeV-Fahrzeugkarten oeffnen Fahrzeugzentrale. WhatsApp bleibt separat. Daten- und Berechnungslogik unveraendert. Basis: bereitgestellte 4.5.0-Datei.

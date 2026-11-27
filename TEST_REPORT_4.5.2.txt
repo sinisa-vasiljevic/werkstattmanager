@@ -1,0 +1,15 @@
+WERKSTATTMANAGER 4.5.2 - Schnellnavigation
+
+PASS 4 dashboard tiles wired
+PASS own filter routes
+PASS tuv scroll target
+PASS tuv cards open correct id
+PASS WhatsApp stops bubbling
+PASS keyboard activation
+PASS original data key
+PASS original render
+PASS original hub logic
+PASS version 4.5.2
+
+Syntaxpruefung Inline-JavaScript und Service Worker bestanden.
+Kein echter Browser/iPhone-Livetest moeglich; kein produktiver End-to-End-Nachweis.
