@@ -1,3 +1,1 @@
-4.5.2: Vier Dashboard-Kacheln navigieren zu Kunden, Garage Eigene, Garage Kundenfahrzeuge und TUeV-Abschnitt. TUeV-Fahrzeugkarten oeffnen Fahrzeugzentrale. WhatsApp bleibt separat. Daten- und Berechnungslogik unveraendert. Basis: bereitgestellte 4.5.1-Datei.
-
-CSS restored from exact user-supplied v4.5.1, original dark navy/orange retained.
+Basis: exakt hochgeladene index.html und sw.js v4.5.1. Nur Dashboard-Klickziele, TUeV-Karten und Versions-/Cachekennung geaendert. CSS unveraendert. WhatsApp stopPropagation. Statische JS-Tests bestanden; kein echter iPhone-Test.
