@@ -1,0 +1,7 @@
+Werkstattmanager v4.5.3 auf Basis der hochgeladenen v4.5.2
+- Fahrzeugschein-Bild beim Kunden-/Fahrzeug-Anlegen auswählbar, lokale Ablage nach Fahrzeugspeicherung in IndexedDB.
+- In der Fahrzeugzentrale: Fahrzeugschein anzeigen, sichern, ergänzen, löschen.
+- OCR nur wenn Browser TextDetector unterstützt; andernfalls manuelle Eingabe. Keine externe KI, keine Cloud.
+- Keine CSS-Änderungen; lokale Daten und bestehende Fahrzeug-/Auftragslogik unverändert.
+- Version und Cache 4.5.3. Browser-/iPhone-End-to-End nicht durchgeführt.
+- Hinweis: Dokumente sind nicht im bisherigen JSON-Backup enthalten und bleiben gerätelokal.
