@@ -1,0 +1,10 @@
+WERKSTATTMANAGER v4.5.1 - DARK NAVY / ORANGE
+Basis: vom Nutzer hochgeladene v4.5.0.
+- Gesamte App: Marineblau, dunkle Karten, orangefarbene Primaeraktionen, helle Texte.
+- Startuebersicht: Aufbau unveraendert.
+- Garage: Filter auf schmalen Geraeten horizontal scrollbar; Fahrzeugbutton kuerzer.
+- Fahrzeugakte: vorhandene Bereiche und Daten bleiben, Direktaktionen gruppiert und seltene Aktionen eingeklappt.
+- Keine Aenderungen an LocalStorage-Schluessel, IndexedDB, Fahrzeug-/Auftragsdaten oder Berechnungslogik.
+- SW-Cacheversion 4.5.1; Manifest-Farben angepasst.
+- Icons bleiben original blau.
+- Statische Syntaxpruefungen und Integritaetskontrolle bestanden; keine iPhone- oder realen Daten-End-to-End-Tests.
