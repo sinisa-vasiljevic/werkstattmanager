@@ -97,7 +97,7 @@ input::placeholder,textarea::placeholder{color:#93a3b9!important}
 @media(max-width:430px){.garage-hero{padding:16px!important}.garage-nav .btn{font-size:13px!important}.sheet{padding:15px!important}}
 </style>
 <style id="bootSafetyStyle">#bootSafety{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:24px;background:#eef2f7;color:#111827;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}#bootSafety .boot-card{width:min(520px,100%);background:#fff;border-radius:20px;padding:22px;box-shadow:0 12px 40px #0f172a22}#bootSafety h2{margin:0 0 8px}#bootSafety p{color:#475569}#bootSafety button{border:0;border-radius:12px;padding:11px 14px;font-weight:750;background:#0b63ce;color:#fff;margin:6px 6px 0 0}#bootSafety button.secondary{background:#e7edf5;color:#1e293b}#bootSafetyDetails{white-space:pre-wrap;overflow-wrap:anywhere;font:12px ui-monospace,monospace;color:#991b1b;background:#fee2e2;border-radius:10px;padding:10px;max-height:180px;overflow:auto}.app-ready #bootSafety{display:none}</style>
-</head><body><header><div><div style="display:flex;align-items:baseline;gap:7px;white-space:nowrap"><small>WERKSTATTMANAGER</small><span style="font-size:10px;font-weight:700;color:#fff;letter-spacing:.04em">v 4.5.6</span></div><h1 id="companyTitle">Meine Werkstatt</h1></div><button class="btn primary" onclick="openQuick()">＋ Neu</button></header><div id="bootSafety" role="status" aria-live="polite"><div class="boot-card"><h2>Werkstattmanager wird gestartet</h2><p id="bootSafetyText">Lokale Daten und Offline-Speicher werden geprüft.</p><div id="bootSafetyActions" style="display:none"><button onclick="location.reload()">Erneut starten</button><button class="secondary" onclick="window.WM_copyStartError()">Fehler kopieren</button></div><pre id="bootSafetyDetails" style="display:none"></pre></div></div><main class="wrap" id="app"></main><nav class="tabs" id="tabs"></nav><div id="modal"></div>
+</head><body><header><div><div style="display:flex;align-items:baseline;gap:7px;white-space:nowrap"><small>WERKSTATTMANAGER</small><span style="font-size:10px;font-weight:700;color:#fff;letter-spacing:.04em">v 4.5.9</span></div><h1 id="companyTitle">Meine Werkstatt</h1></div><button class="btn primary" onclick="openQuick()">＋ Neu</button></header><div id="bootSafety" role="status" aria-live="polite"><div class="boot-card"><h2>Werkstattmanager wird gestartet</h2><p id="bootSafetyText">Lokale Daten und Offline-Speicher werden geprüft.</p><div id="bootSafetyActions" style="display:none"><button onclick="location.reload()">Erneut starten</button><button class="secondary" onclick="window.WM_copyStartError()">Fehler kopieren</button></div><pre id="bootSafetyDetails" style="display:none"></pre></div></div><main class="wrap" id="app"></main><nav class="tabs" id="tabs"></nav><div id="modal"></div>
 <script>
 (function(){
   var firstError='';
@@ -109,7 +109,7 @@ input::placeholder,textarea::placeholder{color:#93a3b9!important}
     if(details){details.textContent=firstError;details.style.display='block'}
     if(actions)actions.style.display='block';
   };
-  window.WM_copyStartError=async function(){var value='Werkstattmanager 4.5.6\n'+firstError;try{await navigator.clipboard.writeText(value);alert('Fehlerdetails kopiert.')}catch(e){prompt('Fehlerdetails kopieren:',value)}};
+  window.WM_copyStartError=async function(){var value='Werkstattmanager 4.5.9\n'+firstError;try{await navigator.clipboard.writeText(value);alert('Fehlerdetails kopiert.')}catch(e){prompt('Fehlerdetails kopieren:',value)}};
   window.addEventListener('error',function(e){window.WM_showStartError(e.error||e.message)});
   window.addEventListener('unhandledrejection',function(e){window.WM_showStartError(e.reason)});
   window.WM_markReady=function(){document.documentElement.classList.add('app-ready')};
@@ -983,7 +983,7 @@ function hMats(...args){return hMats__stage2(...args)}
 function wm422OpenMaintenance(...args){return wm422OpenMaintenance__stage2(...args)}
 /* v4.4.0: Navigation und Fahrzeugzentrale konsolidiert. Hauptnavigation auf Übersicht, Fahrzeuge, Kunden, Leistungen und Optionen reduziert. Fahrzeugbezogene Aufträge, Historie/Kosten, Wartung, Material, Dokumente und Daten sind in der Fahrzeugzentrale gebündelt. */
 
-  /* v4.5.6 Fahrzeugschein: manueller ChatGPT-Transfer ohne API, lokale Dokumentablage. */
+  /* v4.5.9 Fahrzeugschein: manueller ChatGPT-Transfer ohne API, lokale Dokumentablage. */
   let regScanFile=null,regScanSource='',regScanText='',regScanParsed=null;
   function regPicker(mode,kind){const input=document.getElementById(kind==='camera'?'regCameraInput':'regLibraryInput');if(!input)return;input.dataset.mode=mode;input.value='';input.click()}
   function regScanUi(mode){return `<div class="card" id="regScanBox"><h3>📄 Fahrzeugschein mit ChatGPT auslesen</h3><p class="muted">Kein API-Schlüssel erforderlich. Foto auswählen, Auftrag kopieren, Bild selbst in ChatGPT hochladen und die JSON-Antwort hier einfügen. Bitte nur mit Berechtigung zur Weitergabe der Fahrzeugscheindaten.</p><div class="row" style="flex-wrap:wrap;gap:8px"><button type="button" class="btn" onclick="regPicker('${mode}','camera')">📷 Neues Foto</button><button type="button" class="btn" onclick="regPicker('${mode}','library')">🖼️ Vorhandenes Foto</button></div><input type="file" id="regCameraInput" accept="image/*" capture="environment" hidden onchange="regSelect(this.files?.[0],this.dataset.mode)"><input type="file" id="regLibraryInput" accept="image/*" hidden onchange="regSelect(this.files?.[0],this.dataset.mode)"><div id="regScanStatus" class="muted" style="margin-top:8px">Noch kein Bild ausgewählt.</div><div id="regScanPreview"></div><div id="regScanReview"></div><div style="margin-top:12px"><button type="button" class="btn primary" style="width:100%" onclick="regCopyChatPrompt()">1. ChatGPT-Auftrag kopieren</button><button type="button" class="btn" style="width:100%;margin-top:8px" onclick="window.open('https://chatgpt.com','_blank')">2. ChatGPT öffnen und Foto hochladen</button><label style="display:block;margin-top:12px">3. ChatGPT-Antwort (JSON) hier einfügen<textarea id="regChatAnswer" rows="7" placeholder='{"make":"SKODA","model":"OCTAVIA","plate":"..."}' style="display:block;width:100%;min-height:160px;margin-top:10px;resize:vertical"></textarea></label><button type="button" class="btn primary" style="width:100%" onclick="regImportChatAnswer('${mode}')">4. Antwort prüfen und übernehmen</button></div></div>`}
@@ -1019,11 +1019,60 @@ function wm422OpenMaintenance(...args){return wm422OpenMaintenance__stage2(...ar
       regScanParsed=clean;
       regReviewChat(mode,clean);
       const count=regApply(mode,true);
-      const notice=box.querySelector('.notice');if(notice)notice.textContent='Erkannte Daten geprüft anzeigen: '+count+' freie Formularfelder wurden automatisch ausgefüllt. Bitte Angaben kontrollieren und anschließend unten Speichern drücken. Vorhandene Eingaben wurden nicht überschrieben.';
+      const notice=box.querySelector('.notice');if(notice)notice.textContent='Erkannte Angaben: '+count+' freie Felder ausgefüllt. Bitte Daten kontrollieren. Kunde und Fahrzeug können jetzt gemeinsam gespeichert werden.';
+      const btn=document.createElement('button');btn.type='button';btn.className='btn primary';btn.style='width:100%;margin-top:12px';btn.textContent='Kunde und Fahrzeug automatisch anlegen';btn.onclick=()=>regAutoCreate(mode);box.appendChild(btn);
     }catch(e){box.innerHTML='<div class="notice error">'+esc(e.message)+'</div>'}
   }
   function regReviewChat(mode,data){const box=document.getElementById('regScanReview');if(!box)return;const fields=mode==='customer'?[['name','Name des Halters'],['address','Anschrift']]:[['make','Hersteller'],['model','Modell'],['plate','Kennzeichen'],['vin','VIN'],['hsn','HSN'],['tsn','TSN'],['firstRegistration','Erstzulassung'],['kw','Leistung kW']];box.innerHTML=`<div class="notice">ChatGPT-Vorschläge: Bitte jedes Feld mit dem Original vergleichen. Vorhandene Eingaben bleiben unverändert.</div>${fields.map(([key,label])=>`<label class="field"><span>${label}</span><input class="regCandidate" data-key="${key}" value="${esc(data[key]||'')}"></label>`).join('')}<button type="button" class="btn primary" style="width:100%" onclick="regApply('${mode}')">Geprüfte Werte in freie Felder übernehmen</button>`}
   function regApply(mode,silent=false){const map=mode==='customer'?{name:'cn',address:'ca'}:{make:'vmake',model:'vmodel',plate:'vplate',vin:'vvin',hsn:'vhsn',tsn:'vtsn',firstRegistration:'vfirstreg',kw:'vkw'};let n=0;document.querySelectorAll('.regCandidate').forEach(x=>{const field=document.getElementById(map[x.dataset.key]);if(field&&x.value.trim()&&!field.value.trim()){field.value=x.value.trim();n++;if(x.dataset.key==='kw')syncPower('kw');if(x.dataset.key==='firstRegistration'&&document.getElementById('vyear'))document.getElementById('vyear').value=x.value.slice(0,4)}});if(!silent)alert(n+' freie Felder übernommen. Bitte alle Angaben kontrollieren.');return n}
+  /* 4.5.9: One-step creation with duplicate protection and one persistent save. */
+  function regNorm(s){return String(s||'').normalize('NFKC').trim().toLocaleLowerCase('de').replace(/\s+/g,' ')}
+  function regPlate(s){return String(s||'').toUpperCase().replace(/[^A-Z0-9]/g,'')}
+  async function regAutoCreate(mode){
+    const data=regScanParsed;
+    if(!data)return alert('Zuerst die ChatGPT-Antwort einfügen und prüfen.');
+    const val=(key,field)=>String((document.querySelector('.regCandidate[data-key="'+key+'"]')?.value||document.getElementById(field)?.value||data[key]||'')).trim();
+    const name=data.name||val('name','cn'),address=data.address||val('address','ca');
+    const make=val('make','vmake'),model=val('model','vmodel'),plate=val('plate','vplate').toUpperCase(),vin=val('vin','vvin').toUpperCase();
+    if(!name||!address)return alert('Name und Anschrift fehlen. Bitte die vollständigen Halterdaten aus ChatGPT übernehmen, bevor Kunde und Fahrzeug angelegt werden.');
+    if(!make||!model)return alert('Hersteller und Modell fehlen. Bitte die erkannten Fahrzeugdaten prüfen.');
+    if(!vin&&!plate)return alert('FIN oder Kennzeichen fehlt. Ohne Fahrzeugkennung ist keine sichere Dublettenprüfung möglich.');
+    const exact=db.customers.filter(c=>regNorm(c.name)===regNorm(name)&&regNorm(c.address)===regNorm(address));
+    const similar=db.customers.filter(c=>regNorm(c.name)===regNorm(name));
+    if(exact.length>1)return alert('Mehrere identische Kunden vorhanden. Bitte Dubletten zuerst in der Kundenverwaltung bereinigen.');
+    if(!exact.length&&similar.length)return alert('Ein Kunde mit gleichem Namen, aber abweichender Anschrift existiert bereits. Bitte den Kunden manuell prüfen, um keine Dublette anzulegen.');
+    const matching=db.vehicles.filter(v=>(vin&&regPlate(v.vin)===regPlate(vin))||(plate&&regPlate(v.plate)===regPlate(plate)));
+    if(matching.length>1)return alert('Mehrere Fahrzeuge mit gleicher FIN oder gleichem Kennzeichen gefunden. Bitte manuell prüfen.');
+    if(matching.length){
+      const v=matching[0],owner=db.customers.find(c=>c.id===v.customerId);
+      if(owner&&regNorm(owner.name)===regNorm(name)&&regNorm(owner.address)===regNorm(address))return alert('Fahrzeug und Kunde sind bereits vorhanden. Es wurde kein Duplikat angelegt.');
+      return alert('Fahrzeug bereits vorhanden, aber die Kundenzuordnung weicht ab. Bitte Eigentümerwechsel manuell prüfen.');
+    }
+    const classes=db.vehicleClasses||[];
+    const selected=document.getElementById('vclass')?.value;
+    const category=classes.find(c=>c.id===selected)||classes.find(c=>/pkw|personenwagen|auto/i.test(c.name||''))|| (classes.length===1?classes[0]:null);
+    if(!category)return alert('Fahrzeugkategorie ist nicht eindeutig. Bitte zuerst eine Fahrzeugkategorie auswählen.');
+    const customer=exact[0]||{id:id(),name,address,phone:'',email:''};
+    const vehicle={id:id(),type:'customer',customerId:customer.id,vehicleClassId:category.id,make,model,plate,vin,
+      year:(val('firstRegistration','vfirstreg')||data.firstRegistration||'').slice(0,4),
+      firstRegistration:val('firstRegistration','vfirstreg')||data.firstRegistration||'',
+      hsn:val('hsn','vhsn')||data.hsn||'',tsn:(val('tsn','vtsn')||data.tsn||'').toUpperCase(),
+      powerKw:val('kw','vkw')||data.kw||'',powerPs:'',mileage:'',series:'',engine:'',engineCode:'',oilCapacity:'',tuv:'',notes:'',
+      technical:{oilViscosity:'',oilApproval:'',filters:{oil:'',air:'',cabin:'',fuel:''},notes:[]},technicalMeta:{practiceId:'',source:'Fahrzeugschein',status:'Ausgelesen, technische Daten prüfen'}};
+    if(!confirm('Kunde und Fahrzeug jetzt speichern?\n\n'+name+'\n'+address+'\n\n'+make+' '+model+'\n'+plate+'\n'+vin+'\n\n'+(exact.length?'Bestehender Kunde wird verwendet.':'Neuer Kunde wird angelegt.')))return;
+    const oldCustomers=db.customers,oldVehicles=db.vehicles;
+    try{
+      if(!exact.length)db.customers=[...db.customers,customer];
+      db.vehicles=[...db.vehicles,vehicle];
+      // Persist both records together. Never overwrite an existing customer.
+      sanitize4311();localStorage.setItem(KEY,JSON.stringify(db));
+    }catch(e){db.customers=oldCustomers;db.vehicles=oldVehicles;alert('Speichern fehlgeschlagen: '+e.message);return;}
+    const file=regScanFile;
+    regScanParsed=null;regScanFile=null;regScanSource='';
+    closeModal();render();
+    if(file){try{await regStore(vehicle.id,file);alert('Kunde und Fahrzeug gespeichert. Fahrzeugschein in Fahrzeugakte hinterlegt.')}catch(e){alert('Kunde und Fahrzeug gespeichert, aber Foto konnte nicht hinterlegt werden: '+e.message)}}
+    else alert('Kunde und Fahrzeug gespeichert. Kein Fahrzeugschein-Foto in der App ausgewählt.');
+  }
   function regDb(){return w424DocDb()}
   async function regStore(vid,file){if(!vid||!file)return;const d=await regDb();const existing=await new Promise((resolve,reject)=>{const q=d.transaction('docs').objectStore('docs').getAll();q.onsuccess=()=>resolve(q.result.filter(x=>x.vehicleId===vid&&x.kind==='registration'));q.onerror=()=>reject(q.error)});if(existing.length&&!confirm('Für dieses Fahrzeug ist bereits ein Fahrzeugschein gespeichert. Weiteren Fahrzeugschein hinzufügen?'))return;const record={id:'reg_'+id(),vehicleId:vid,entryId:'',kind:'registration',name:file.name||'Fahrzeugschein.jpg',size:file.size,createdAt:new Date().toISOString(),blob:file};await new Promise((resolve,reject)=>{const tx=d.transaction('docs','readwrite');tx.objectStore('docs').put(record);tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error)});}
   async function regDelete(docId,vid){if(!confirm('Fahrzeugschein wirklich dauerhaft löschen?'))return;try{const d=await regDb();await new Promise((resolve,reject)=>{const tx=d.transaction('docs','readwrite'),q=tx.objectStore('docs').get(docId);q.onsuccess=()=>{if(q.result?.vehicleId===vid&&q.result?.kind==='registration')tx.objectStore('docs').delete(docId)};tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error)});hDocs(vid)}catch(e){alert('Löschen fehlgeschlagen: '+e.message)}}

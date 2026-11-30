@@ -1,0 +1,8 @@
+Werkstattmanager 4.5.9
+- Kunden- und Fahrzeuganlage mit einem Bestaetigungsschritt nach ChatGPT-Auslesen.
+- Kunden-Dublettenpruefung nach Name und Anschrift; Fahrzeug-Dublettenpruefung per FIN/Kennzeichen.
+- Kunde und Fahrzeug gemeinsam lokal gespeichert, keine manuellen Kundenauswahl erforderlich.
+- Fahrzeugscheinfoto wird nach erfolgreichem Speichern in der Fahrzeugakte hinterlegt.
+- Sichtbare Versionsnummer und Service Worker auf 4.5.9 gesetzt.
+- Unklare Dubletten und unvollstaendige Daten blockieren automatisches Anlegen.
+- Keine automatische Bilderkennung: ChatGPT-Foto weiterhin separat hochladen.
