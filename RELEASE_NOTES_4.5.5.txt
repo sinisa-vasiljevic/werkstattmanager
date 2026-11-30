@@ -1,0 +1,7 @@
+Werkstattmanager v4.5.5
+- Zwei getrennte Optionen: Neues Foto aufnehmen oder vorhandenes Foto aus Fotos/Dateien waehlen.
+- Fuer vorhandene Fotos kein capture-Attribut, damit iPhone die Mediathek/Dateiauswahl anbieten kann.
+- Anthropic KI-Erkennung aus v4.5.4 beibehalten.
+- Version und Service Worker Cache auf 4.5.5 aktualisiert.
+- Design, Kundendaten, Fahrzeuge und Auftraege unveraendert.
+- API-Key und iPhone Ende-zu-Ende-Test weiterhin erforderlich.
