@@ -1,0 +1,8 @@
+Werkstattmanager 4.5.7 (Basis 4.5.6)
+- ChatGPT-JSON wird auch aus Antworten mit Einleitung und Markdown erkannt.
+- Klare Fehlermeldung, wenn statt JSON nur Erklaerungstext eingefuegt wurde.
+- Bekannte Feldnamen-Varianten und deutsches Datum werden uebernommen.
+- Erkannte Fahrzeugdaten werden beim Wechsel von Kundenanlage zur Fahrzeuganlage weitergereicht.
+- iPhone-Eingabefeld mit Abstand und hoeherem Textbereich.
+- Cache-Version 4.5.7. Kein API-Schluessel, keine automatische Bilderkennung.
+- Unveraendert: Datenbank-Schluessel, Garage, Auftraege, Materialien, Wartung und lokale Speicherung.
