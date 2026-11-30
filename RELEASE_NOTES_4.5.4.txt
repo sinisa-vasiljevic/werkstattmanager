@@ -1,0 +1,10 @@
+Werkstattmanager v4.5.4 auf Basis der vom Nutzer erneut hochgeladenen v4.5.3
+- Nur Fahrzeugschein-Erkennung: Anthropic Vision statt lokaler TextDetector-OCR.
+- Vorschlaege pruefen und nur freie Felder befuellen.
+- Foto bleibt wie bisher nach Fahrzeug-Speichern in IndexedDB.
+- API-Schluessel pro Browsersitzung; kein Schluessel im Quellcode.
+- Bild wird nach ausdruecklicher Zustimmung zur Erkennung an Anthropic gesendet; kostenpflichtiger API-Zugang erforderlich.
+- Versionsanzeige und Service-Worker-Cache auf 4.5.4 aktualisiert.
+- Bestehendes Design, Fahrzeug-/Kunden-/Auftragslogik unveraendert.
+- WICHTIG: Dokumente in IndexedDB sind weiterhin NICHT im JSON-Backup enthalten.
+- JavaScript-Syntax und ZIP-Integritaet geprueft; echter iPhone- und API-End-to-End-Test ohne API-Key nicht durchfuehrbar.
