@@ -1,0 +1,8 @@
+Werkstattmanager 4.5.6 (Basis: originale v4.5.3)
+- Fahrzeugschein: vorhandenes Foto oder Kamera getrennt auswählbar.
+- Bestehenden ChatGPT-Ablauf für Fahrzeugschein ergänzt: Auftrag kopieren, ChatGPT öffnen, Foto manuell hochladen, JSON-Antwort einfügen und kontrolliert übernehmen.
+- Keine API-Schlüssel, keine direkte API-Verbindung, keine lokale OCR.
+- Bildspeicherung im Fahrzeug bleibt lokal wie in 4.5.3; übrige Module und Design unverändert.
+- Service Worker Cache auf 4.5.6 gesetzt.
+- Achtung: ChatGPT erhält das Bild erst durch manuelles Hochladen. Datenschutz und ChatGPT-Limits beachten.
+- Tests: JS-Syntax und ZIP-Integrität geprüft; echter iPhone-/ChatGPT-End-to-End-Test nicht durchgeführt.
