@@ -1,0 +1,9 @@
+Werkstattmanager 4.5.8 (Basis 4.5.6; Reparaturen aus 4.5.7 enthalten)
+- JSON aus ChatGPT auch mit Begleittext und Markdown einlesen.
+- Feld A (Kennzeichen) wird im ChatGPT-Auftrag besonders hervorgehoben.
+- Nach Schritt 4 werden leere Formularfelder direkt ausgefuellt; bestehende Eingaben bleiben erhalten.
+- Erkannte Fahrzeugdaten werden bei Wechsel aus Kundenanlage uebertragen.
+- Groesseres Eingabefeld auf iPhone.
+- Keine automatische OCR, kein API-Schluessel; Bild muss in ChatGPT separat hochgeladen werden.
+- Unveraenderte Speicherung, vorhandene Daten werden nicht geloescht.
+- Tests: Syntax, JSON-Parser, ZIP; kein iPhone-End-to-End-Test.
